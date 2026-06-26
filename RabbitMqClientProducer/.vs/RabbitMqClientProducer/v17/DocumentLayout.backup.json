@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\athul\\source\\repos\\RabbitMqClientProducer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEFCBED7-F643-484C-B7D7-7DAE42067F20}|RabbitMqClientProducer\\RabbitMqClientProducer.csproj|c:\\users\\athul\\source\\repos\\rabbitmqclientproducer\\rabbitmqclientproducer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEFCBED7-F643-484C-B7D7-7DAE42067F20}|RabbitMqClientProducer\\RabbitMqClientProducer.csproj|solutionrelative:rabbitmqclientproducer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEFCBED7-F643-484C-B7D7-7DAE42067F20}|RabbitMqClientProducer\\RabbitMqClientProducer.csproj|c:\\users\\athul\\source\\repos\\rabbitmqclientproducer\\rabbitmqclientproducer\\rabbitmqclientproducer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CEFCBED7-F643-484C-B7D7-7DAE42067F20}|RabbitMqClientProducer\\RabbitMqClientProducer.csproj|solutionrelative:rabbitmqclientproducer\\rabbitmqclientproducer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 260,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RabbitMqClientProducer",
+              "DocumentMoniker": "C:\\Users\\athul\\source\\repos\\RabbitMqClientProducer\\RabbitMqClientProducer\\RabbitMqClientProducer.csproj",
+              "RelativeDocumentMoniker": "RabbitMqClientProducer\\RabbitMqClientProducer.csproj",
+              "ToolTip": "C:\\Users\\athul\\source\\repos\\RabbitMqClientProducer\\RabbitMqClientProducer\\RabbitMqClientProducer.csproj",
+              "RelativeToolTip": "RabbitMqClientProducer\\RabbitMqClientProducer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-03T18:34:24.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\athul\\source\\repos\\RabbitMqClientProducer\\RabbitMqClientProducer\\Program.cs",
+              "RelativeDocumentMoniker": "RabbitMqClientProducer\\Program.cs",
+              "ToolTip": "C:\\Users\\athul\\source\\repos\\RabbitMqClientProducer\\RabbitMqClientProducer\\Program.cs",
+              "RelativeToolTip": "RabbitMqClientProducer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T18:30:37.962Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

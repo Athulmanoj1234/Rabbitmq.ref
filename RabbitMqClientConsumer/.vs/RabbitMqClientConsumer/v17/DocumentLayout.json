@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\athul\\source\\repos\\RabbitMqClientConsumer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06F50B3C-F538-43A4-B153-77CE2F0E0091}|RabbitMqClientConsumer\\RabbitMqClientConsumer.csproj|c:\\users\\athul\\source\\repos\\rabbitmqclientconsumer\\rabbitmqclientconsumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06F50B3C-F538-43A4-B153-77CE2F0E0091}|RabbitMqClientConsumer\\RabbitMqClientConsumer.csproj|solutionrelative:rabbitmqclientconsumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 260,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\athul\\source\\repos\\RabbitMqClientConsumer\\RabbitMqClientConsumer\\Program.cs",
+              "RelativeDocumentMoniker": "RabbitMqClientConsumer\\Program.cs",
+              "ToolTip": "C:\\Users\\athul\\source\\repos\\RabbitMqClientConsumer\\RabbitMqClientConsumer\\Program.cs",
+              "RelativeToolTip": "RabbitMqClientConsumer\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T19:40:43.661Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
